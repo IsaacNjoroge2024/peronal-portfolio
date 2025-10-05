@@ -1,0 +1,57 @@
+{
+  "name": "personal-portfolio-frontend",
+  "version": "1.0.0",
+  "description": "Isaac Njoroge's personal portfolio website built with Next.js, TypeScript, and Tailwind CSS",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IsaacNjoroge2024/personal-portfolio-frontend.git"
+  },
+  "keywords": [
+    "portfolio",
+    "nextjs",
+    "typescript",
+    "tailwindcss",
+    "react",
+    "backend-engineer",
+    "software-engineer"
+  ],
+  "author": "Isaac Njoroge <isaacnj02@gmail.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/IsaacNjoroge2024/personal-portfolio-frontend/issues"
+  },
+  "homepage": "https://github.com/IsaacNjoroge2024/personal-portfolio-frontend#readme",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "dependencies": {
+    "@headlessui/react": "^1.7.17",
+    "@tanstack/react-query": "^4.36.1",
+    "autoprefixer": "^10.4.16",
+    "clsx": "^2.0.0",
+    "lucide-react": "^0.263.1",
+    "next": "^14.0.4",
+    "postcss": "^8.4.32",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-intersection-observer": "^9.5.3",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.3.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "eslint": "^8.56.0",
+    "eslint-config-next": "^14.0.4"
+  }
+}
